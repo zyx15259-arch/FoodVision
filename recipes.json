@@ -1,0 +1,2404 @@
+[
+  {
+    "id": "r001",
+    "name": "西红柿炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "经典家常菜，酸甜可口。",
+    "minutes": 15,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西红柿",
+        "amount": "2个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "3个"
+      }
+    ],
+    "steps": [
+      "西红柿切块，鸡蛋打散",
+      "先炒鸡蛋至凝固盛出",
+      "炒软西红柿后倒回鸡蛋翻匀调味"
+    ],
+    "image": "tomato-egg.webp",
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r002",
+    "name": "青椒炒肉",
+    "category": "家常炒菜",
+    "description": "简单下饭的家常炒菜。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "青椒",
+        "amount": "2个"
+      },
+      {
+        "name": "猪肉",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "青椒切丝，猪肉切片加少量生抽淀粉拌匀",
+      "炒熟猪肉",
+      "加入青椒翻炒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r003",
+    "name": "胡萝卜炒西兰花",
+    "category": "家常炒菜",
+    "description": "营养丰富的蔬菜搭配。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      },
+      {
+        "name": "西兰花",
+        "amount": "250克"
+      }
+    ],
+    "steps": [
+      "胡萝卜切片，西兰花掰小朵",
+      "西兰花和胡萝卜焯水",
+      "沥干后下锅翻炒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r004",
+    "name": "土豆丝炒青椒",
+    "category": "家常炒菜",
+    "description": "清爽脆嫩，制作简单。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": "2个"
+      },
+      {
+        "name": "青椒",
+        "amount": "1个"
+      }
+    ],
+    "steps": [
+      "土豆切丝漂洗，青椒切丝",
+      "热锅炒土豆丝至熟",
+      "加入青椒炒匀调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r005",
+    "name": "黄瓜炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "清淡爽口。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "amount": "1根"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "3个"
+      }
+    ],
+    "steps": [
+      "黄瓜切片，鸡蛋打散",
+      "炒蛋盛出",
+      "炒黄瓜后加入鸡蛋翻匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r006",
+    "name": "洋葱炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "香气浓郁，营养丰富。",
+    "minutes": 15,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "amount": "1个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "3个"
+      }
+    ],
+    "steps": [
+      "洋葱切丝，鸡蛋打散",
+      "炒蛋盛出",
+      "洋葱炒软后加入鸡蛋"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r007",
+    "name": "蒜蓉西兰花",
+    "category": "家常炒菜",
+    "description": "清淡健康的蔬菜料理。",
+    "minutes": 12,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西兰花",
+        "amount": "300克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "西兰花掰小朵洗净，蒜切末",
+      "西兰花焯水沥干",
+      "爆香蒜末后翻炒西兰花"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r008",
+    "name": "酸辣土豆丝",
+    "category": "家常炒菜",
+    "description": "酸辣开胃。",
+    "minutes": 15,
+    "taste": "酸辣",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": "2个"
+      },
+      {
+        "name": "辣椒",
+        "amount": "1个"
+      }
+    ],
+    "steps": [
+      "土豆切丝冲洗，辣椒切细",
+      "爆香辣椒后炒土豆丝至熟",
+      "加醋和盐调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r009",
+    "name": "清炒白菜",
+    "category": "家常炒菜",
+    "description": "简单清爽的家常菜。",
+    "minutes": 12,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "白菜",
+        "amount": "350克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "白菜洗净切段，蒜切末",
+      "爆香蒜末",
+      "先炒菜梗再炒菜叶至熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r010",
+    "name": "香菇炒青菜",
+    "category": "家常炒菜",
+    "description": "菌菇与蔬菜的搭配。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "150克"
+      },
+      {
+        "name": "青菜",
+        "amount": "250克"
+      }
+    ],
+    "steps": [
+      "香菇切片青菜洗净",
+      "先炒香菇至熟",
+      "加入青菜翻炒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r011",
+    "name": "木耳炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "口感丰富。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "木耳",
+        "amount": "80克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "3个"
+      }
+    ],
+    "steps": [
+      "使用充分泡发且新鲜的木耳洗净，鸡蛋打散",
+      "炒蛋盛出",
+      "木耳煮熟后与鸡蛋合炒"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r012",
+    "name": "蒜蓉空心菜",
+    "category": "家常炒菜",
+    "description": "清爽可口。",
+    "minutes": 12,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "空心菜",
+        "amount": "300克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "空心菜洗净切段，蒜切末",
+      "爆香蒜末",
+      "先炒梗再加叶至熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r013",
+    "name": "芹菜炒肉",
+    "category": "家常炒菜",
+    "description": "荤素搭配。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "芹菜",
+        "amount": "250克"
+      },
+      {
+        "name": "猪肉",
+        "amount": "150克"
+      }
+    ],
+    "steps": [
+      "芹菜切段，猪肉切丝",
+      "炒熟猪肉",
+      "加入芹菜翻炒至熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r014",
+    "name": "豆角炒肉",
+    "category": "家常炒菜",
+    "description": "家常下饭菜。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "豆角",
+        "amount": "250克"
+      },
+      {
+        "name": "猪肉",
+        "amount": "150克"
+      }
+    ],
+    "steps": [
+      "豆角切段并煮至完全熟透，猪肉切丝",
+      "炒熟猪肉",
+      "加入熟豆角翻炒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r015",
+    "name": "香菇炒鸡肉",
+    "category": "家常炒菜",
+    "description": "鲜香美味。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "150克"
+      },
+      {
+        "name": "鸡肉",
+        "amount": "250克"
+      }
+    ],
+    "steps": [
+      "香菇切片，鸡肉切块腌制",
+      "炒鸡肉至熟透",
+      "加入香菇炒熟调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r016",
+    "name": "韭菜炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "经典家常搭配。",
+    "minutes": 15,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "韭菜",
+        "amount": "150克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "3个"
+      }
+    ],
+    "steps": [
+      "韭菜切段，鸡蛋打散",
+      "鸡蛋炒至凝固",
+      "加入韭菜快炒至熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r017",
+    "name": "西葫芦炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "口感清爽。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西葫芦",
+        "amount": "1个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "3个"
+      }
+    ],
+    "steps": [
+      "西葫芦切片，鸡蛋打散",
+      "炒蛋盛出",
+      "炒熟西葫芦后与蛋合炒"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r018",
+    "name": "青椒炒土豆片",
+    "category": "家常炒菜",
+    "description": "简单易做。",
+    "minutes": 20,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "青椒",
+        "amount": "1个"
+      },
+      {
+        "name": "土豆",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "青椒切块土豆切薄片",
+      "土豆片炒熟",
+      "加入青椒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r019",
+    "name": "蒜苔炒肉",
+    "category": "家常炒菜",
+    "description": "香味浓郁。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "蒜苔",
+        "amount": "200克"
+      },
+      {
+        "name": "猪肉",
+        "amount": "150克"
+      }
+    ],
+    "steps": [
+      "蒜苔切段，猪肉切片",
+      "炒熟猪肉",
+      "加入蒜苔炒熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r020",
+    "name": "白菜炒肉",
+    "category": "家常炒菜",
+    "description": "营养均衡。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "白菜",
+        "amount": "300克"
+      },
+      {
+        "name": "猪肉",
+        "amount": "150克"
+      }
+    ],
+    "steps": [
+      "白菜切段猪肉切片",
+      "炒熟猪肉",
+      "先加白菜梗再加叶炒熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r021",
+    "name": "土豆炖牛肉",
+    "category": "肉类菜品",
+    "description": "经典炖菜，适合搭配米饭。",
+    "minutes": 80,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": "2个"
+      },
+      {
+        "name": "牛肉",
+        "amount": "350克"
+      }
+    ],
+    "steps": [
+      "牛肉切块焯水洗净，土豆切块",
+      "牛肉加水炖至软熟",
+      "加入土豆炖熟收汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r022",
+    "name": "可乐鸡翅",
+    "category": "肉类菜品",
+    "description": "甜咸适口。",
+    "minutes": 35,
+    "taste": "甜咸",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡翅",
+        "amount": "400克"
+      },
+      {
+        "name": "可乐",
+        "amount": "200毫升"
+      }
+    ],
+    "steps": [
+      "鸡翅洗净擦干，两面煎香",
+      "加入可乐和少量生抽炖煮",
+      "鸡翅熟透后收汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r023",
+    "name": "红烧排骨",
+    "category": "肉类菜品",
+    "description": "软烂入味。",
+    "minutes": 65,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "排骨",
+        "amount": "500克"
+      }
+    ],
+    "steps": [
+      "排骨焯水后沥干",
+      "炒香后加生抽老抽和水炖煮",
+      "熟透软烂后收汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r024",
+    "name": "宫保鸡丁",
+    "category": "肉类菜品",
+    "description": "经典川味家常菜。",
+    "minutes": 25,
+    "taste": "香辣",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "amount": "250克"
+      },
+      {
+        "name": "黄瓜",
+        "amount": "1根"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      }
+    ],
+    "steps": [
+      "鸡肉、黄瓜、胡萝卜切丁",
+      "炒熟鸡丁后加入蔬菜",
+      "以生抽、醋、糖和辣椒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r025",
+    "name": "鱼香肉丝",
+    "category": "肉类菜品",
+    "description": "酸甜微辣。",
+    "minutes": 25,
+    "taste": "酸辣",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "猪肉",
+        "amount": "200克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      },
+      {
+        "name": "木耳",
+        "amount": "80克"
+      }
+    ],
+    "steps": [
+      "猪肉、胡萝卜和泡发木耳切丝",
+      "炒熟肉丝及木耳",
+      "加入胡萝卜和醋糖生抽调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r026",
+    "name": "青椒肉丝",
+    "category": "肉类菜品",
+    "description": "简单下饭。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "青椒",
+        "amount": "2个"
+      },
+      {
+        "name": "猪肉",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "青椒和猪肉切丝",
+      "炒熟肉丝",
+      "加入青椒炒匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r027",
+    "name": "红烧鸡块",
+    "category": "肉类菜品",
+    "description": "酱香浓郁。",
+    "minutes": 50,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "amount": "400克"
+      },
+      {
+        "name": "土豆",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "鸡肉和土豆切块",
+      "鸡块炒香加水和酱油焖煮",
+      "土豆加入后炖至鸡肉和土豆熟透"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r028",
+    "name": "洋葱炒牛肉",
+    "category": "肉类菜品",
+    "description": "鲜香嫩滑。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "洋葱",
+        "amount": "1个"
+      },
+      {
+        "name": "牛肉",
+        "amount": "250克"
+      }
+    ],
+    "steps": [
+      "洋葱切丝，牛肉切薄片腌制",
+      "炒熟牛肉",
+      "与洋葱合炒"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r029",
+    "name": "番茄炖牛腩",
+    "category": "肉类菜品",
+    "description": "酸甜浓郁。",
+    "minutes": 90,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西红柿",
+        "amount": "3个"
+      },
+      {
+        "name": "牛肉",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "牛肉切块焯水，西红柿切块",
+      "炒软番茄加入牛肉和水",
+      "炖至牛肉软熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r030",
+    "name": "香煎鸡胸肉",
+    "category": "肉类菜品",
+    "description": "适合日常简餐。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡胸肉",
+        "amount": "300克"
+      }
+    ],
+    "steps": [
+      "鸡胸肉切均匀薄片并调味",
+      "中火两面煎至完全熟透",
+      "静置片刻后切片"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r031",
+    "name": "蒜香排骨",
+    "category": "肉类菜品",
+    "description": "蒜香十足。",
+    "minutes": 50,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "排骨",
+        "amount": "500克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "4瓣"
+      }
+    ],
+    "steps": [
+      "排骨焯水沥干，蒜切末",
+      "煎香排骨和蒜末",
+      "加水焖至排骨熟透收汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r032",
+    "name": "土豆炖鸡",
+    "category": "肉类菜品",
+    "description": "家常炖菜。",
+    "minutes": 50,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": "2个"
+      },
+      {
+        "name": "鸡肉",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "土豆与鸡肉切块",
+      "鸡肉炒香后加水炖",
+      "放入土豆炖至熟透"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r033",
+    "name": "红烧肉",
+    "category": "肉类菜品",
+    "description": "肥而不腻。",
+    "minutes": 75,
+    "taste": "甜咸",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "五花肉",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "五花肉切块焯水",
+      "煸香后加酱油、少量糖和水",
+      "小火炖至软熟收汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r034",
+    "name": "胡萝卜炖羊肉",
+    "category": "肉类菜品",
+    "description": "温暖滋补的炖菜。",
+    "minutes": 90,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "胡萝卜",
+        "amount": "2根"
+      },
+      {
+        "name": "羊肉",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "羊肉切块焯水，胡萝卜切滚刀块",
+      "羊肉加水炖软熟",
+      "加入胡萝卜炖熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r035",
+    "name": "香菇蒸鸡",
+    "category": "肉类菜品",
+    "description": "鲜嫩多汁。",
+    "minutes": 40,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "150克"
+      },
+      {
+        "name": "鸡肉",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "香菇切块鸡肉切小块调味",
+      "铺入蒸盘",
+      "水开后蒸至鸡肉完全熟透"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r036",
+    "name": "紫菜蛋花汤",
+    "category": "汤类",
+    "description": "简单快捷的家常汤。",
+    "minutes": 10,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "紫菜",
+        "amount": "10克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "紫菜冲洗，鸡蛋打散",
+      "水开加入紫菜",
+      "沿锅边倒入蛋液煮至凝固调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r037",
+    "name": "西红柿鸡蛋汤",
+    "category": "汤类",
+    "description": "酸甜开胃。",
+    "minutes": 15,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西红柿",
+        "amount": "2个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "西红柿切块炒软",
+      "加入水煮开",
+      "倒入打散的鸡蛋煮熟调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r038",
+    "name": "冬瓜排骨汤",
+    "category": "汤类",
+    "description": "清淡鲜美。",
+    "minutes": 65,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "冬瓜",
+        "amount": "350克"
+      },
+      {
+        "name": "排骨",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "排骨焯水后加水炖熟",
+      "冬瓜去皮切块",
+      "加入冬瓜煮软调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r039",
+    "name": "玉米排骨汤",
+    "category": "汤类",
+    "description": "清甜营养。",
+    "minutes": 70,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "玉米",
+        "amount": "1根"
+      },
+      {
+        "name": "排骨",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "排骨焯水，玉米切段",
+      "一起加水炖煮",
+      "排骨熟透、玉米熟后调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r040",
+    "name": "香菇鸡汤",
+    "category": "汤类",
+    "description": "鲜香暖胃。",
+    "minutes": 70,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "150克"
+      },
+      {
+        "name": "鸡肉",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "鸡肉焯水，香菇洗净",
+      "加水炖煮鸡肉和香菇",
+      "熟透后调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r041",
+    "name": "萝卜排骨汤",
+    "category": "汤类",
+    "description": "清甜可口。",
+    "minutes": 65,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "白萝卜",
+        "amount": "1根"
+      },
+      {
+        "name": "排骨",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "排骨焯水加水炖煮",
+      "白萝卜切块加入",
+      "煮至排骨熟透萝卜软熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r042",
+    "name": "冬瓜虾仁汤",
+    "category": "汤类",
+    "description": "清爽鲜美。",
+    "minutes": 20,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "冬瓜",
+        "amount": "350克"
+      },
+      {
+        "name": "虾仁",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "冬瓜切片，虾仁去虾线洗净",
+      "水开煮冬瓜",
+      "加入虾仁煮至完全熟透"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r043",
+    "name": "菠菜蛋花汤",
+    "category": "汤类",
+    "description": "清淡易做。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "菠菜",
+        "amount": "200克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "菠菜洗净焯水，鸡蛋打散",
+      "另起锅煮水",
+      "加入菠菜和蛋液煮熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r044",
+    "name": "海带豆腐汤",
+    "category": "汤类",
+    "description": "清淡家常汤。",
+    "minutes": 20,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "海带",
+        "amount": "100克"
+      },
+      {
+        "name": "豆腐",
+        "amount": "300克"
+      }
+    ],
+    "steps": [
+      "海带洗净切片，豆腐切块",
+      "海带入水煮熟",
+      "加入豆腐煮沸调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r045",
+    "name": "菌菇豆腐汤",
+    "category": "汤类",
+    "description": "鲜美清爽。",
+    "minutes": 20,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "150克"
+      },
+      {
+        "name": "豆腐",
+        "amount": "300克"
+      }
+    ],
+    "steps": [
+      "香菇切片，豆腐切块",
+      "香菇加水充分煮熟",
+      "加入豆腐煮开调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r046",
+    "name": "蛋炒饭",
+    "category": "主食",
+    "description": "利用剩米饭制作的简餐。",
+    "minutes": 15,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "米饭",
+        "amount": "300克"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "鸡蛋打散炒至凝固",
+      "加入妥善冷藏的熟米饭炒散",
+      "充分加热至整体热透调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r047",
+    "name": "西红柿鸡蛋面",
+    "category": "主食",
+    "description": "经典家常面食。",
+    "minutes": 20,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西红柿",
+        "amount": "2个"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      },
+      {
+        "name": "面条",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "西红柿炒软，加入水煮开",
+      "放面条煮熟",
+      "倒蛋液煮至凝固"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r048",
+    "name": "青菜肉丝面",
+    "category": "主食",
+    "description": "营养丰富的汤面。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "青菜",
+        "amount": "150克"
+      },
+      {
+        "name": "猪肉",
+        "amount": "150克"
+      },
+      {
+        "name": "面条",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "青菜洗净，猪肉切丝炒熟",
+      "水开煮面条",
+      "加肉丝青菜煮熟"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r049",
+    "name": "土豆焖饭",
+    "category": "主食",
+    "description": "简单方便的一锅饭。",
+    "minutes": 45,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": "2个"
+      },
+      {
+        "name": "米饭",
+        "amount": "300克"
+      }
+    ],
+    "steps": [
+      "土豆切小丁煮熟",
+      "与熟米饭及少量水一起焖热",
+      "拌匀调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r050",
+    "name": "鸡肉炒饭",
+    "category": "主食",
+    "description": "荤素搭配。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡肉",
+        "amount": "200克"
+      },
+      {
+        "name": "米饭",
+        "amount": "300克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      }
+    ],
+    "steps": [
+      "鸡肉胡萝卜切丁",
+      "鸡肉炒熟透再加胡萝卜",
+      "加入妥善冷藏的米饭炒至整体热透"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r051",
+    "name": "牛肉面",
+    "category": "主食",
+    "description": "经典面食。",
+    "minutes": 60,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "牛肉",
+        "amount": "300克"
+      },
+      {
+        "name": "面条",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "牛肉切块炖至软熟",
+      "另锅将面条煮熟",
+      "盛面加牛肉与汤"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r052",
+    "name": "香菇鸡肉粥",
+    "category": "主食",
+    "description": "软糯暖胃。",
+    "minutes": 45,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "100克"
+      },
+      {
+        "name": "鸡肉",
+        "amount": "150克"
+      },
+      {
+        "name": "大米",
+        "amount": "100克"
+      }
+    ],
+    "steps": [
+      "大米洗净加水煮粥",
+      "切小块的鸡肉和香菇放入",
+      "煮至鸡肉完全熟透且米粒软烂"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r053",
+    "name": "蔬菜炒面",
+    "category": "主食",
+    "description": "方便快捷。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "面条",
+        "amount": "200克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      },
+      {
+        "name": "青菜",
+        "amount": "150克"
+      }
+    ],
+    "steps": [
+      "面条先煮熟沥干，胡萝卜切丝青菜洗净",
+      "炒熟蔬菜",
+      "加入面条翻炒至热透"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r054",
+    "name": "玉米胡萝卜饭",
+    "category": "主食",
+    "description": "清甜可口。",
+    "minutes": 40,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "玉米",
+        "amount": "100克"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      },
+      {
+        "name": "大米",
+        "amount": "150克"
+      }
+    ],
+    "steps": [
+      "大米洗净，玉米粒和胡萝卜丁准备好",
+      "放入电饭煲加水煮饭",
+      "确认米饭和蔬菜熟透后拌匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r055",
+    "name": "鸡蛋三明治",
+    "category": "主食",
+    "description": "方便携带的简餐。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      },
+      {
+        "name": "面包",
+        "amount": "4片"
+      }
+    ],
+    "steps": [
+      "鸡蛋煎至蛋黄蛋白凝固",
+      "面包可稍烤",
+      "夹入鸡蛋切半"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r056",
+    "name": "香蕉牛奶",
+    "category": "早餐与饮品",
+    "description": "简单方便的饮品。",
+    "minutes": 5,
+    "taste": "甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香蕉",
+        "amount": "1根"
+      },
+      {
+        "name": "牛奶",
+        "amount": "250毫升"
+      }
+    ],
+    "steps": [
+      "香蕉去皮切段",
+      "与巴氏杀菌牛奶一起搅打",
+      "立即饮用"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r057",
+    "name": "草莓牛奶",
+    "category": "早餐与饮品",
+    "description": "香甜顺滑。",
+    "minutes": 5,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "草莓",
+        "amount": "150克"
+      },
+      {
+        "name": "牛奶",
+        "amount": "250毫升"
+      }
+    ],
+    "steps": [
+      "草莓洗净去蒂",
+      "与冷藏牛奶混合搅打",
+      "立即饮用"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r058",
+    "name": "牛奶燕麦粥",
+    "category": "早餐与饮品",
+    "description": "方便快捷的早餐。",
+    "minutes": 12,
+    "taste": "甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "牛奶",
+        "amount": "250毫升"
+      },
+      {
+        "name": "燕麦",
+        "amount": "50克"
+      }
+    ],
+    "steps": [
+      "将燕麦加入牛奶小火煮",
+      "搅拌至燕麦软熟",
+      "盛出"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r059",
+    "name": "苹果燕麦粥",
+    "category": "早餐与饮品",
+    "description": "清甜饱腹。",
+    "minutes": 15,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "苹果",
+        "amount": "1个"
+      },
+      {
+        "name": "燕麦",
+        "amount": "50克"
+      }
+    ],
+    "steps": [
+      "苹果洗净切丁",
+      "燕麦加水煮软",
+      "加入苹果丁煮至所需口感"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r061",
+    "name": "牛奶面包",
+    "category": "早餐与饮品",
+    "description": "简单早餐搭配。",
+    "minutes": 5,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "牛奶",
+        "amount": "250毫升"
+      },
+      {
+        "name": "面包",
+        "amount": "2片"
+      }
+    ],
+    "steps": [
+      "面包按喜好加热",
+      "取未过期牛奶",
+      "搭配食用"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r062",
+    "name": "水果沙拉",
+    "category": "早餐与饮品",
+    "description": "水果可自由搭配，建议选择至少两种：苹果、香蕉、橙子、草莓、葡萄、菠萝、猕猴桃、蓝莓、芒果、西瓜、梨、桃子、火龙果、橘子。",
+    "minutes": 10,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "苹果",
+        "amount": "适量"
+      },
+      {
+        "name": "香蕉",
+        "amount": "适量"
+      },
+      {
+        "name": "橙子",
+        "amount": "适量"
+      },
+      {
+        "name": "草莓",
+        "amount": "适量"
+      },
+      {
+        "name": "葡萄",
+        "amount": "适量"
+      },
+      {
+        "name": "菠萝",
+        "amount": "适量"
+      },
+      {
+        "name": "猕猴桃",
+        "amount": "适量"
+      },
+      {
+        "name": "蓝莓",
+        "amount": "适量"
+      },
+      {
+        "name": "芒果",
+        "amount": "适量"
+      },
+      {
+        "name": "西瓜",
+        "amount": "适量"
+      },
+      {
+        "name": "梨",
+        "amount": "适量"
+      },
+      {
+        "name": "桃子",
+        "amount": "适量"
+      },
+      {
+        "name": "火龙果",
+        "amount": "适量"
+      },
+      {
+        "name": "橘子",
+        "amount": "适量"
+      }
+    ],
+    "steps": [
+      "选择至少两种水果，洗净并按需去皮去核",
+      "将水果切成适口大小",
+      "拌匀后食用，可按喜好加入酸奶"
+    ],
+    "image": null,
+    "seasoning_note": "水果可自由增减，数量按人数调整；酸奶等配料可按口味选择。",
+    "fruit_options": [
+      "苹果",
+      "香蕉",
+      "橙子",
+      "草莓",
+      "葡萄",
+      "菠萝",
+      "猕猴桃",
+      "蓝莓",
+      "芒果",
+      "西瓜",
+      "梨",
+      "桃子",
+      "火龙果",
+      "橘子"
+    ],
+    "fruit_min_types": 2
+  },
+  {
+    "id": "r063",
+    "name": "玉米牛奶",
+    "category": "早餐与饮品",
+    "description": "香甜饮品。",
+    "minutes": 15,
+    "taste": "甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "玉米",
+        "amount": "150克"
+      },
+      {
+        "name": "牛奶",
+        "amount": "250毫升"
+      }
+    ],
+    "steps": [
+      "玉米粒煮至熟软",
+      "加入牛奶搅打",
+      "需要时再次加热"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r064",
+    "name": "煎鸡蛋吐司",
+    "category": "早餐与饮品",
+    "description": "简单快捷。",
+    "minutes": 12,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      },
+      {
+        "name": "面包",
+        "amount": "2片"
+      }
+    ],
+    "steps": [
+      "鸡蛋打入锅中煎至完全凝固",
+      "吐司煎香",
+      "将鸡蛋放在吐司上"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r065",
+    "name": "酸奶水果杯",
+    "category": "早餐与饮品",
+    "description": "清爽水果搭配。",
+    "minutes": 8,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "酸奶",
+        "amount": "200克"
+      },
+      {
+        "name": "草莓",
+        "amount": "150克"
+      },
+      {
+        "name": "香蕉",
+        "amount": "1根"
+      }
+    ],
+    "steps": [
+      "草莓洗净去蒂、香蕉去皮切片",
+      "酸奶倒入杯中",
+      "摆入水果后即食"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r066",
+    "name": "凉拌黄瓜",
+    "category": "凉菜及其他",
+    "description": "清爽开胃。",
+    "minutes": 10,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "黄瓜",
+        "amount": "2根"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "黄瓜洗净切块，蒜切末",
+      "拌入蒜、醋和少量盐",
+      "即拌即食"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r067",
+    "name": "凉拌木耳",
+    "category": "凉菜及其他",
+    "description": "爽脆可口。",
+    "minutes": 20,
+    "taste": "酸辣",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "木耳",
+        "amount": "100克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "使用充分泡发且新鲜的木耳洗净煮熟",
+      "沥干后冷却",
+      "用蒜、醋、辣椒调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r068",
+    "name": "凉拌西兰花",
+    "category": "凉菜及其他",
+    "description": "清淡健康。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西兰花",
+        "amount": "300克"
+      }
+    ],
+    "steps": [
+      "西兰花洗净掰小朵",
+      "焯至熟后沥干",
+      "拌入盐和少量香油"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r069",
+    "name": "土豆泥",
+    "category": "凉菜及其他",
+    "description": "口感绵密。",
+    "minutes": 25,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "土豆",
+        "amount": "400克"
+      },
+      {
+        "name": "牛奶",
+        "amount": "100毫升"
+      }
+    ],
+    "steps": [
+      "土豆去皮切块蒸熟",
+      "压成泥",
+      "加入牛奶拌匀再加热调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r070",
+    "name": "蔬菜沙拉",
+    "category": "凉菜及其他",
+    "description": "清爽健康。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "生菜",
+        "amount": "150克"
+      },
+      {
+        "name": "黄瓜",
+        "amount": "1根"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "1根"
+      }
+    ],
+    "steps": [
+      "蔬菜充分洗净，胡萝卜可先焯熟",
+      "切块沥干",
+      "拌入适量沙拉调味汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r071",
+    "name": "凉拌菠菜",
+    "category": "凉菜及其他",
+    "description": "简单爽口。",
+    "minutes": 15,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "菠菜",
+        "amount": "300克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "菠菜洗净后焯熟",
+      "沥干切段",
+      "与蒜末和醋拌匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r072",
+    "name": "烤玉米",
+    "category": "凉菜及其他",
+    "description": "香甜可口。",
+    "minutes": 30,
+    "taste": "甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "玉米",
+        "amount": "2根"
+      }
+    ],
+    "steps": [
+      "玉米去皮洗净",
+      "烤箱烤至籽粒熟软",
+      "取出稍凉"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r073",
+    "name": "煎豆腐",
+    "category": "凉菜及其他",
+    "description": "外焦里嫩。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "豆腐",
+        "amount": "300克"
+      }
+    ],
+    "steps": [
+      "豆腐切厚片并吸干水分",
+      "两面煎至金黄且热透",
+      "调味装盘"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r074",
+    "name": "水果拼盘",
+    "category": "凉菜及其他",
+    "description": "水果可自由搭配，建议选择至少两种：苹果、香蕉、橙子、草莓、葡萄、菠萝、猕猴桃、蓝莓、芒果、西瓜、梨、桃子、火龙果、橘子。",
+    "minutes": 10,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "苹果",
+        "amount": "适量"
+      },
+      {
+        "name": "香蕉",
+        "amount": "适量"
+      },
+      {
+        "name": "橙子",
+        "amount": "适量"
+      },
+      {
+        "name": "草莓",
+        "amount": "适量"
+      },
+      {
+        "name": "葡萄",
+        "amount": "适量"
+      },
+      {
+        "name": "菠萝",
+        "amount": "适量"
+      },
+      {
+        "name": "猕猴桃",
+        "amount": "适量"
+      },
+      {
+        "name": "蓝莓",
+        "amount": "适量"
+      },
+      {
+        "name": "芒果",
+        "amount": "适量"
+      },
+      {
+        "name": "西瓜",
+        "amount": "适量"
+      },
+      {
+        "name": "梨",
+        "amount": "适量"
+      },
+      {
+        "name": "桃子",
+        "amount": "适量"
+      },
+      {
+        "name": "火龙果",
+        "amount": "适量"
+      },
+      {
+        "name": "橘子",
+        "amount": "适量"
+      }
+    ],
+    "steps": [
+      "选择至少两种水果，洗净并按需去皮去核",
+      "将水果切成适口大小",
+      "摆盘后食用"
+    ],
+    "image": null,
+    "seasoning_note": "水果可自由增减，数量按人数调整；酸奶等配料可按口味选择。",
+    "fruit_options": [
+      "苹果",
+      "香蕉",
+      "橙子",
+      "草莓",
+      "葡萄",
+      "菠萝",
+      "猕猴桃",
+      "蓝莓",
+      "芒果",
+      "西瓜",
+      "梨",
+      "桃子",
+      "火龙果",
+      "橘子"
+    ],
+    "fruit_min_types": 2
+  },
+  {
+    "id": "r075",
+    "name": "蒸南瓜",
+    "category": "凉菜及其他",
+    "description": "软糯香甜。",
+    "minutes": 25,
+    "taste": "甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "南瓜",
+        "amount": "400克"
+      }
+    ],
+    "steps": [
+      "南瓜去籽洗净切块",
+      "水开后蒸至软熟",
+      "取出装盘"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油、酱油、醋等常备调味料按做法和口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r076",
+    "name": "草莓酸奶碗",
+    "category": "早餐与饮品",
+    "description": "清新水果酸奶碗",
+    "minutes": 10,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "草莓",
+        "amount": "150克"
+      },
+      {
+        "name": "酸奶",
+        "amount": "200克"
+      },
+      {
+        "name": "燕麦脆",
+        "amount": "30克"
+      }
+    ],
+    "steps": [
+      "草莓洗净去蒂切片",
+      "酸奶铺入碗中",
+      "摆入草莓和燕麦脆，立即食用"
+    ],
+    "image": "strawberry-yogurt.webp",
+    "seasoning_note": "可按个人口味调整配料。"
+  },
+  {
+    "id": "r077",
+    "name": "西兰花炒鸡胸肉",
+    "category": "家常炒菜",
+    "description": "西兰花和鸡胸肉的家常搭配",
+    "minutes": 25,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "西兰花",
+        "amount": "200克"
+      },
+      {
+        "name": "鸡胸肉",
+        "amount": "200克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "2瓣"
+      }
+    ],
+    "steps": [
+      "西兰花掰小朵焯熟，鸡胸肉切片",
+      "爆香蒜片，炒鸡肉至完全熟透",
+      "加入西兰花合炒调味"
+    ],
+    "image": "broccoli-chicken.webp",
+    "seasoning_note": "盐和油按口味准备。"
+  },
+  {
+    "id": "r078",
+    "name": "蒜香茄子",
+    "category": "家常炒菜",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "茄子",
+        "amount": "1根"
+      },
+      {
+        "name": "大蒜",
+        "amount": "3瓣"
+      }
+    ],
+    "steps": [
+      "茄子洗净切条，大蒜切末",
+      "锅中加少量油，将茄子炒软并炒熟",
+      "加入蒜末和适量生抽，翻炒均匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r079",
+    "name": "菠萝炒饭",
+    "category": "主食",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 20,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "amount": "150克"
+      },
+      {
+        "name": "米饭",
+        "amount": "1碗"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "1个"
+      },
+      {
+        "name": "胡萝卜",
+        "amount": "半根"
+      }
+    ],
+    "steps": [
+      "菠萝和胡萝卜切丁，鸡蛋打散",
+      "胡萝卜炒熟，加入鸡蛋炒至凝固",
+      "加入米饭翻炒至热透，加入菠萝丁拌匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r080",
+    "name": "菠萝咕咾肉",
+    "category": "肉类菜品",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 35,
+    "taste": "酸甜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "菠萝",
+        "amount": "150克"
+      },
+      {
+        "name": "猪肉",
+        "amount": "200克"
+      },
+      {
+        "name": "青椒",
+        "amount": "1个"
+      }
+    ],
+    "steps": [
+      "猪肉切块，菠萝和青椒切块",
+      "猪肉裹少量淀粉后煎至熟透",
+      "以番茄酱、醋和少量糖调汁，加入全部食材翻炒均匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r081",
+    "name": "地三鲜",
+    "category": "家常炒菜",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 30,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "茄子",
+        "amount": "1根"
+      },
+      {
+        "name": "土豆",
+        "amount": "1个"
+      },
+      {
+        "name": "青椒",
+        "amount": "1个"
+      }
+    ],
+    "steps": [
+      "茄子、土豆和青椒洗净切块",
+      "土豆与茄子分别煎炒至熟透",
+      "加入青椒及少量生抽，炒熟后出锅"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r082",
+    "name": "香菇豆腐汤",
+    "category": "汤类",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 20,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "4朵"
+      },
+      {
+        "name": "豆腐",
+        "amount": "1块"
+      }
+    ],
+    "steps": [
+      "香菇洗净切片，豆腐切块",
+      "香菇加水煮开，放入豆腐",
+      "煮至食材熟透，加少量盐调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r083",
+    "name": "香菇炒鸡蛋",
+    "category": "家常炒菜",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 15,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "4朵"
+      },
+      {
+        "name": "鸡蛋",
+        "amount": "2个"
+      }
+    ],
+    "steps": [
+      "香菇洗净切片，鸡蛋打散",
+      "将鸡蛋炒至凝固盛出",
+      "香菇炒熟，加入鸡蛋翻炒均匀"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r084",
+    "name": "香菇炖土豆",
+    "category": "家常炒菜",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 25,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "4朵"
+      },
+      {
+        "name": "土豆",
+        "amount": "1个"
+      }
+    ],
+    "steps": [
+      "香菇和土豆洗净切块",
+      "香菇略炒后加入土豆和适量水",
+      "加盖炖至土豆熟软后调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r085",
+    "name": "香菇白菜汤",
+    "category": "汤类",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 20,
+    "taste": "清淡",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "4朵"
+      },
+      {
+        "name": "白菜",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "香菇洗净切片，白菜洗净切段",
+      "香菇加水煮开，放入白菜",
+      "煮至食材熟透，加盐调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r086",
+    "name": "香菇小白菜",
+    "category": "家常炒菜",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 15,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "4朵"
+      },
+      {
+        "name": "小白菜",
+        "amount": "200克"
+      }
+    ],
+    "steps": [
+      "香菇和小白菜洗净，香菇切片，小白菜切段",
+      "锅中放少量油，先炒熟香菇",
+      "加入小白菜翻炒至熟，加少量盐调味"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  },
+  {
+    "id": "r087",
+    "name": "油焖香菇",
+    "category": "家常炒菜",
+    "description": "家常菜，份量可按人数调整。",
+    "minutes": 20,
+    "taste": "咸鲜",
+    "servings": 2,
+    "ingredients": [
+      {
+        "name": "香菇",
+        "amount": "200克"
+      },
+      {
+        "name": "大蒜",
+        "amount": "2瓣"
+      }
+    ],
+    "steps": [
+      "香菇洗净切块，大蒜切末",
+      "锅中加少量油，炒香蒜末后加入香菇",
+      "加入少量生抽和清水，加盖焖至熟透后收汁"
+    ],
+    "image": null,
+    "seasoning_note": "盐、油及其他调味料按口味准备，不计入主料匹配。"
+  }
+]
